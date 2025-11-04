@@ -1,0 +1,11 @@
+bak
+.envrc
+dist-esbuild
+node_modules
+.DS_Store
+secrets.txt
+local.settings.json
+request.log
+deploy.log
+dist/
+local.settings.json
